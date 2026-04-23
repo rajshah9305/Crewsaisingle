@@ -67,7 +67,7 @@ export default function ExecutionDetailsPage() {
   };
 
   return (
-    <div className="h-screen flex flex-col bg-gradient-to-br from-white via-white-subtle to-white-secondary overflow-hidden antialiased">
+    <div className="min-h-screen flex flex-col bg-gradient-to-br from-white via-white-subtle to-white-secondary  antialiased">
       {/* Header */}
       <header className="border-b border-black-10 bg-white/80 backdrop-blur-sm z-50 flex-shrink-0 shadow-sm">
         <div className="w-full px-4 py-3">

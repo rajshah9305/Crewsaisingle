@@ -95,7 +95,7 @@ export default function AgentsPage() {
   };
 
   return (
-    <div className="h-screen flex flex-col bg-gradient-to-br from-white via-white-subtle to-white-secondary overflow-hidden antialiased">
+    <div className="min-h-screen flex flex-col bg-gradient-to-br from-white via-white-subtle to-white-secondary  antialiased">
       {/* Header */}
       <header className="border-b border-black-10 bg-white/95 backdrop-blur-md z-50 flex-shrink-0 shadow-sm">
         <div className="w-full max-w-[1200px] mx-auto px-6 py-4">
@@ -128,7 +128,7 @@ export default function AgentsPage() {
       </header>
 
       {/* Main Content */}
-      <div className="flex-1 overflow-hidden">
+      <div className="flex-1 ">
         <div className="h-full flex flex-col">
           {/* Action Bar */}
           <div className="flex-shrink-0 px-6 py-4 border-b border-black-10 bg-white-subtle">
@@ -175,7 +175,7 @@ export default function AgentsPage() {
               ) : agentsLoading ? (
                 <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-4">
                   {[1, 2, 3, 4, 5, 6].map((i) => (
-                    <div key={i} className="rounded-xl border border-black-10 overflow-hidden shadow-md bg-white">
+                    <div key={i} className="rounded-xl border border-black-10  shadow-md bg-white">
                       <div className="p-5 space-y-4">
                         <div className="flex items-center gap-3">
                           <Skeleton className="h-11 w-11 rounded-xl flex-shrink-0 border border-black-10" />
