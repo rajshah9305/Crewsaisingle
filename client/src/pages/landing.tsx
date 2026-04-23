@@ -150,7 +150,7 @@ export default function Landing() {
               Built for Every Use Case
             </h2>
             <p className="text-lg text-orange-100 text-center mb-8">
-              From content creation to code review, RAJAI adapts to your workflow
+              From content creation to code review, RAJAI Platform adapts to your workflow
             </p>
             
             <div className="grid grid-cols-2 md:grid-cols-3 gap-4">

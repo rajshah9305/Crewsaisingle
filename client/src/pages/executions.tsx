@@ -33,7 +33,7 @@ export default function ExecutionsPage() {
   const failedCount = executions.filter(e => e.status === "failed").length;
 
   return (
-    <div className="h-screen flex flex-col bg-gradient-to-br from-white via-white-subtle to-white-secondary overflow-hidden antialiased">
+    <div className="min-h-screen flex flex-col bg-gradient-to-br from-white via-white-subtle to-white-secondary  antialiased">
       {/* Header */}
       <header className="border-b border-black-10 bg-white/95 backdrop-blur-md z-50 flex-shrink-0 shadow-sm">
         <div className="w-full max-w-[1200px] mx-auto px-6 py-4">
@@ -66,7 +66,7 @@ export default function ExecutionsPage() {
       </header>
 
       {/* Main Content */}
-      <div className="flex-1 overflow-hidden">
+      <div className="flex-1 ">
         <div className="h-full flex flex-col">
           {/* Stats Bar */}
           <div className="flex-shrink-0 px-6 py-4 border-b border-black-10 bg-white-subtle">

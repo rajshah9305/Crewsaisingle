@@ -287,6 +287,16 @@ export default function Dashboard() {
 
   const executions = Array.isArray(executionsData) ? executionsData : [];
 
+  const { data: healthData } = useQuery<{
+    status: string;
+    database: string;
+    gemini: string;
+  }>({
+    queryKey: ["/api/health"],
+    queryFn: () => apiRequest("GET", "/api/health"),
+    refetchInterval: 30000,
+  });
+
   const executeMutation = useMutation({
     mutationFn: async (agentId: string) => {
       return await apiRequest("POST", `/api/agents/${agentId}/execute`);
@@ -410,7 +420,7 @@ export default function Dashboard() {
         <header className="mb-8">
           <div className="text-center mb-6">
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-extrabold mb-2 bg-gradient-to-r from-gray-900 via-orange-600 to-gray-900 bg-clip-text text-transparent tracking-tight">
-              RAJ AI
+              RAJAI Platform
             </h1>
             <p className="text-base sm:text-lg text-muted-foreground font-medium tracking-wide">
               multi-agent orchestration platform
@@ -611,21 +621,21 @@ export default function Dashboard() {
                       System Status
                     </h4>
                     <p className="text-sm text-muted-foreground mb-4">
-                      All systems operational
+                      {!healthData ? "Checking system status..." : healthData.status === "healthy" ? "All systems operational" : "System issues detected"}
                     </p>
                     <div className="space-y-3 text-sm">
                       <div className="flex justify-between items-center">
                         <span className="text-muted-foreground">
-                          API Response
+                          Database
                         </span>
-                        <Badge className="bg-green-50 text-green-700 border-green-200">
-                          98ms
+                        <Badge className={healthData?.database === "connected" ? "bg-green-50 text-green-700 border-green-200" : "bg-red-50 text-red-700 border-red-200"}>
+                          {healthData?.database || "checking..."}
                         </Badge>
                       </div>
                       <div className="flex justify-between items-center">
-                        <span className="text-muted-foreground">Uptime</span>
-                        <Badge className="bg-green-50 text-green-700 border-green-200">
-                          99.9%
+                        <span className="text-muted-foreground">Gemini API</span>
+                        <Badge className={healthData?.gemini === "configured" ? "bg-green-50 text-green-700 border-green-200" : "bg-red-50 text-red-700 border-red-200"}>
+                          {healthData?.gemini || "checking..."}
                         </Badge>
                       </div>
                       <div className="flex justify-between items-center">
@@ -745,7 +755,7 @@ export default function Dashboard() {
                 Platform Settings
               </h2>
               <p className="text-sm text-muted-foreground">
-                Configure your RAJ AI workspace
+                Configure your RAJAI Platform workspace
               </p>
             </div>
 
@@ -763,7 +773,7 @@ export default function Dashboard() {
                       Workspace Name
                     </label>
                     <Input
-                      placeholder="RAJ AI Workspace"
+                      placeholder="RAJAI Platform Workspace"
                       className="border-orange-200"
                     />
                   </div>
@@ -819,7 +829,7 @@ export default function Dashboard() {
 
         <footer className="mt-16 pt-8 border-t border-border">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-muted-foreground">
-            <p>© 2025 RAJ AI. All rights reserved.</p>
+            <p>© 2025 RAJAI Platform. All rights reserved.</p>
             <div className="flex items-center gap-4">
               <a
                 href="#"

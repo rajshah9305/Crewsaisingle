@@ -357,7 +357,7 @@ Built with modern web technologies and powered by Google Gemini AI. Special than
 
 <div align="center">
 
-**Made with ❤️ by the RAJAI Team**
+**Made with ❤️ by the RAJAI Platform Team**
 
 [⭐ Star us on GitHub](https://github.com/rajshah9305/Crewsaisingle) • [🐛 Report Bug](https://github.com/rajshah9305/Crewsaisingle/issues) • [✨ Request Feature](https://github.com/rajshah9305/Crewsaisingle/issues)
 

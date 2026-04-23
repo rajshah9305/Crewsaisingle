@@ -1,6 +1,6 @@
 # 🌟 RAJAI Platform - Feature Overview
 
-## What Makes RAJAI Stand Out
+## What Makes RAJAI Platform Stand Out
 
 RAJAI Platform is not just another AI agent tool—it's a **production-ready, enterprise-grade orchestration platform** designed with modern best practices, security, and user experience in mind.
 
@@ -330,7 +330,7 @@ Graceful error handling:
 
 ## 📊 Comparison with Competitors
 
-| Feature | RAJAI | Competitor A | Competitor B |
+| Feature | RAJAI Platform | Competitor A | Competitor B |
 |---------|-------|--------------|--------------|
 | TypeScript | ✅ 100% | ⚠️ Partial | ❌ No |
 | Modern UI | ✅ Yes | ⚠️ Basic | ⚠️ Outdated |
@@ -444,7 +444,7 @@ Built to grow from prototype to enterprise without major rewrites.
 
 ---
 
-## 💡 Why Choose RAJAI?
+## 💡 Why Choose RAJAI Platform?
 
 **For Developers:**
 - Clean, maintainable codebase
@@ -475,6 +475,6 @@ Built to grow from prototype to enterprise without major rewrites.
 
 ---
 
-**Built with ❤️ by the RAJAI Team**
+**Built with ❤️ by the RAJAI Platform Team**
 
 *Making AI agent orchestration accessible, beautiful, and powerful.*
